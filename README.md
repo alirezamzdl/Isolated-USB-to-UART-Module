@@ -48,7 +48,7 @@ In the default configuration (no DC/DC converter fitted):
 
 ## Documentation
 
-For pinout, operating modes and electrical specifications, see the [datasheet](docs/BW_U2UISO_Datasheet.pdf).
+For pinout, operating modes and electrical specifications, see the [datasheet](docs/BW_U2UISO_Datasheet V1.pdf).
 
 ## Important Notice
 
